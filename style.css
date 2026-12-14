@@ -23,7 +23,7 @@ nav{
 nav a{
     text-decoration : none;
     color : gray;
-    font-size:13px;
+    font-size:15px;
 }
 nav :hover {
     color : #245c43;
@@ -37,7 +37,7 @@ nav :hover {
     cursor:pointer ;
 }
 .hero-section{
-    padding : 100px 8%;
+    padding : 40px 7%;
 }
 .hero-section p{
     color : rgb(63, 105, 63);
@@ -53,6 +53,14 @@ nav :hover {
     letter-spacing : 3px;
     line-height : 1.0;
     margin-bottom : 20px;
+}
+.hero-section .highlight span{
+    font-weight : bold;
+    color :#166b45
+}
+.hero-section .highlight span span{
+    font-weight : bold;
+    color :rgb(235, 179, 60);
 }
 .hero-section h2{
     color : #666666;
@@ -81,6 +89,22 @@ nav :hover {
     border : none;
     padding : 20px 25px;
     border-radius: 5px;
+}
+.logo{
+    display : flex;
+    align-items: center;
+    gap : 2px;
+}
+.logo .logo-label img{
+    width : 200px;
+    height : auto;
+    object-fit: contain;
+    display : inline-block;
+}
+.logo .logo-title{
+    font-size:25px;
+    font-weight :bold;
+    color : #245c43;
 }
 .catogeries{
     display : flex;
