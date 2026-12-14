@@ -194,6 +194,25 @@ nav :hover {
     margin-bottom:8px;
     color :#666666;
 }
+
+.contact{
+    padding : 60px 8%;
+    text-align: center;
+    background-color: #ffffff;
+}
+.contact h2{
+    font-size : 30px;
+    color : #245c43;
+    margin-bottom:20px;
+}
+
+.contact p{
+    color :#666666;
+    font-size:17px;
+    margin-bottom:10px;
+}
+
+
 footer {
     background-color: #245c43;
     color: white;
@@ -201,6 +220,7 @@ footer {
     padding: 20px;
     font-size: 15px;
 }
+
 footer span{
     font-weight : bold;
     color :whitesmoke;
