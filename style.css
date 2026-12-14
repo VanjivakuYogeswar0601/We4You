@@ -179,3 +179,29 @@ nav :hover {
     object-fit: cover;
     border-radius: 5px;
 }
+.about {
+    padding :70px 8%;
+    text-align : center;
+    background-color: #f3f7f3;
+}
+.about h2{
+    font-size:35px;
+    color :#245c43;
+    margin-bottom : 10px;
+}
+.about p{
+    font-size : 20px;
+    margin-bottom:8px;
+    color :#666666;
+}
+footer {
+    background-color: #245c43;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 15px;
+}
+footer span{
+    font-weight : bold;
+    color :whitesmoke;
+}
