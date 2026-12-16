@@ -38,20 +38,21 @@ nav :hover {
 }
 .hero-section{
     padding : 40px 7%;
+    position :relative;
 }
 .hero-section p{
     color : rgb(63, 105, 63);
     font-size:60px;
-    max-width : 1100px;
+    max-width : 720px;
     letter-spacing : 2px;
     margin-bottom : 20px;
 }
 .hero-section h1{
     color : rgb(242, 176, 44);
-    font-size : 80px;
-    max-width : 750px;
+    font-size : 70px;
+    max-width : 720px;
     letter-spacing : 3px;
-    line-height : 1.0;
+    line-height : 0.8;
     margin-bottom : 20px;
 }
 .hero-section .highlight span{
@@ -224,4 +225,17 @@ footer {
 footer span{
     font-weight : bold;
     color :whitesmoke;
+}
+.hero-image {
+    width : 400px;
+    top :10px;
+    right : 5%;
+    position: absolute;
+}
+.hero-section .hero-image img{
+    width:100%;
+    max-width:700px;
+    height : auto;
+    object-fit: cover;
+    display:block;
 }
